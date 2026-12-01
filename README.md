@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/70119381?v=4&s=200" width="150" alt="Soren.EXE avatar" />
-
-# S O R E N . E X E
+<img src="./Soren.EXE%20Cyberpunk%20Wolf%20Developer%20Banner.png" width="100%" alt="Soren.EXE — Developer, Creator, Leader" />
 
 **Software Development • Automation • Community Leadership**
 
